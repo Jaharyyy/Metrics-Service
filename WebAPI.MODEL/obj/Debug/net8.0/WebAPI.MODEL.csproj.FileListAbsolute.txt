@@ -1,0 +1,57 @@
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\Web.API.Rest.PH\WebAPI.MODEL\bin\Debug\net8.0\WebAPI.MODEL.deps.json
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\Web.API.Rest.PH\WebAPI.MODEL\bin\Debug\net8.0\WebAPI.MODEL.dll
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\Web.API.Rest.PH\WebAPI.MODEL\bin\Debug\net8.0\WebAPI.MODEL.pdb
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\Web.API.Rest.PH\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\Web.API.Rest.PH\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.AssemblyInfoInputs.cache
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\Web.API.Rest.PH\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.AssemblyInfo.cs
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\Web.API.Rest.PH\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.csproj.CoreCompileInputs.cache
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\Web.API.Rest.PH\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.dll
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\Web.API.Rest.PH\WebAPI.MODEL\obj\Debug\net8.0\refint\WebAPI.MODEL.dll
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\Web.API.Rest.PH\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.pdb
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\Web.API.Rest.PH\WebAPI.MODEL\obj\Debug\net8.0\ref\WebAPI.MODEL.dll
+C:\Users\Navi\Documents\Visual Studio 2022\Projects\PlasticHouseWebAPI\WebAPI.MODEL\bin\Debug\net8.0\WebAPI.MODEL.deps.json
+C:\Users\Navi\Documents\Visual Studio 2022\Projects\PlasticHouseWebAPI\WebAPI.MODEL\bin\Debug\net8.0\WebAPI.MODEL.dll
+C:\Users\Navi\Documents\Visual Studio 2022\Projects\PlasticHouseWebAPI\WebAPI.MODEL\bin\Debug\net8.0\WebAPI.MODEL.pdb
+C:\Users\Navi\Documents\Visual Studio 2022\Projects\PlasticHouseWebAPI\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Navi\Documents\Visual Studio 2022\Projects\PlasticHouseWebAPI\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.AssemblyInfoInputs.cache
+C:\Users\Navi\Documents\Visual Studio 2022\Projects\PlasticHouseWebAPI\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.AssemblyInfo.cs
+C:\Users\Navi\Documents\Visual Studio 2022\Projects\PlasticHouseWebAPI\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.csproj.CoreCompileInputs.cache
+C:\Users\Navi\Documents\Visual Studio 2022\Projects\PlasticHouseWebAPI\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.dll
+C:\Users\Navi\Documents\Visual Studio 2022\Projects\PlasticHouseWebAPI\WebAPI.MODEL\obj\Debug\net8.0\refint\WebAPI.MODEL.dll
+C:\Users\Navi\Documents\Visual Studio 2022\Projects\PlasticHouseWebAPI\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.pdb
+C:\Users\Navi\Documents\Visual Studio 2022\Projects\PlasticHouseWebAPI\WebAPI.MODEL\obj\Debug\net8.0\ref\WebAPI.MODEL.dll
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.MODEL\bin\Debug\net8.0\WebAPI.MODEL.deps.json
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.MODEL\bin\Debug\net8.0\WebAPI.MODEL.dll
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.MODEL\bin\Debug\net8.0\WebAPI.MODEL.pdb
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.AssemblyInfoInputs.cache
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.AssemblyInfo.cs
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.csproj.CoreCompileInputs.cache
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.dll
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.MODEL\obj\Debug\net8.0\refint\WebAPI.MODEL.dll
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.pdb
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.MODEL\obj\Debug\net8.0\ref\WebAPI.MODEL.dll
+C:\Users\Navi\OneDrive\Escritorio\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.MODEL\bin\Debug\net8.0\WebAPI.MODEL.deps.json
+C:\Users\Navi\OneDrive\Escritorio\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.MODEL\bin\Debug\net8.0\WebAPI.MODEL.dll
+C:\Users\Navi\OneDrive\Escritorio\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.MODEL\bin\Debug\net8.0\WebAPI.MODEL.pdb
+C:\Users\Navi\OneDrive\Escritorio\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.csproj.AssemblyReference.cache
+C:\Users\Navi\OneDrive\Escritorio\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Navi\OneDrive\Escritorio\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.AssemblyInfoInputs.cache
+C:\Users\Navi\OneDrive\Escritorio\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.AssemblyInfo.cs
+C:\Users\Navi\OneDrive\Escritorio\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.csproj.CoreCompileInputs.cache
+C:\Users\Navi\OneDrive\Escritorio\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.dll
+C:\Users\Navi\OneDrive\Escritorio\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.MODEL\obj\Debug\net8.0\refint\WebAPI.MODEL.dll
+C:\Users\Navi\OneDrive\Escritorio\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.pdb
+C:\Users\Navi\OneDrive\Escritorio\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.MODEL\obj\Debug\net8.0\ref\WebAPI.MODEL.dll
+C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.MODEL\bin\Debug\net8.0\WebAPI.MODEL.deps.json
+C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.MODEL\bin\Debug\net8.0\WebAPI.MODEL.dll
+C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.MODEL\bin\Debug\net8.0\WebAPI.MODEL.pdb
+C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.csproj.AssemblyReference.cache
+C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.AssemblyInfoInputs.cache
+C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.AssemblyInfo.cs
+C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.csproj.CoreCompileInputs.cache
+C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.dll
+C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.MODEL\obj\Debug\net8.0\refint\WebAPI.MODEL.dll
+C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.pdb
+C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.MODEL\obj\Debug\net8.0\ref\WebAPI.MODEL.dll

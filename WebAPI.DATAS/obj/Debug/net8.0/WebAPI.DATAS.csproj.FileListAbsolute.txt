@@ -1,0 +1,60 @@
+C:\Users\Navi\Documents\Visual Studio 2022\Projects\PlasticHouseWebAPI\WebAPI.DATAS\bin\Debug\net8.0\WebAPI.DATAS.deps.json
+C:\Users\Navi\Documents\Visual Studio 2022\Projects\PlasticHouseWebAPI\WebAPI.DATAS\bin\Debug\net8.0\WebAPI.DATAS.dll
+C:\Users\Navi\Documents\Visual Studio 2022\Projects\PlasticHouseWebAPI\WebAPI.DATAS\bin\Debug\net8.0\WebAPI.DATAS.pdb
+C:\Users\Navi\Documents\Visual Studio 2022\Projects\PlasticHouseWebAPI\WebAPI.DATAS\bin\Debug\net8.0\WebAPI.MODEL.dll
+C:\Users\Navi\Documents\Visual Studio 2022\Projects\PlasticHouseWebAPI\WebAPI.DATAS\bin\Debug\net8.0\WebAPI.MODEL.pdb
+C:\Users\Navi\Documents\Visual Studio 2022\Projects\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.DATAS.csproj.AssemblyReference.cache
+C:\Users\Navi\Documents\Visual Studio 2022\Projects\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.DATAS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Navi\Documents\Visual Studio 2022\Projects\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.DATAS.AssemblyInfoInputs.cache
+C:\Users\Navi\Documents\Visual Studio 2022\Projects\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.DATAS.AssemblyInfo.cs
+C:\Users\Navi\Documents\Visual Studio 2022\Projects\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.DATAS.csproj.CoreCompileInputs.cache
+C:\Users\Navi\Documents\Visual Studio 2022\Projects\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.D.ECE2C779.Up2Date
+C:\Users\Navi\Documents\Visual Studio 2022\Projects\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.DATAS.dll
+C:\Users\Navi\Documents\Visual Studio 2022\Projects\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\refint\WebAPI.DATAS.dll
+C:\Users\Navi\Documents\Visual Studio 2022\Projects\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.DATAS.pdb
+C:\Users\Navi\Documents\Visual Studio 2022\Projects\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\ref\WebAPI.DATAS.dll
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\bin\Debug\net8.0\WebAPI.DATAS.deps.json
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\bin\Debug\net8.0\WebAPI.DATAS.dll
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\bin\Debug\net8.0\WebAPI.DATAS.pdb
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\bin\Debug\net8.0\WebAPI.MODEL.dll
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\bin\Debug\net8.0\WebAPI.MODEL.pdb
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.DATAS.csproj.AssemblyReference.cache
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.DATAS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.DATAS.AssemblyInfoInputs.cache
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.DATAS.AssemblyInfo.cs
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.DATAS.csproj.CoreCompileInputs.cache
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.D.ECE2C779.Up2Date
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.DATAS.dll
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\refint\WebAPI.DATAS.dll
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.DATAS.pdb
+C:\Users\Navi\OneDrive\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\ref\WebAPI.DATAS.dll
+C:\Users\Navi\OneDrive\Escritorio\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\bin\Debug\net8.0\WebAPI.DATAS.deps.json
+C:\Users\Navi\OneDrive\Escritorio\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\bin\Debug\net8.0\WebAPI.DATAS.dll
+C:\Users\Navi\OneDrive\Escritorio\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\bin\Debug\net8.0\WebAPI.DATAS.pdb
+C:\Users\Navi\OneDrive\Escritorio\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\bin\Debug\net8.0\WebAPI.MODEL.dll
+C:\Users\Navi\OneDrive\Escritorio\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\bin\Debug\net8.0\WebAPI.MODEL.pdb
+C:\Users\Navi\OneDrive\Escritorio\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.DATAS.csproj.AssemblyReference.cache
+C:\Users\Navi\OneDrive\Escritorio\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.DATAS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Navi\OneDrive\Escritorio\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.DATAS.AssemblyInfoInputs.cache
+C:\Users\Navi\OneDrive\Escritorio\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.DATAS.AssemblyInfo.cs
+C:\Users\Navi\OneDrive\Escritorio\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.DATAS.csproj.CoreCompileInputs.cache
+C:\Users\Navi\OneDrive\Escritorio\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.D.ECE2C779.Up2Date
+C:\Users\Navi\OneDrive\Escritorio\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.DATAS.dll
+C:\Users\Navi\OneDrive\Escritorio\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\refint\WebAPI.DATAS.dll
+C:\Users\Navi\OneDrive\Escritorio\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.DATAS.pdb
+C:\Users\Navi\OneDrive\Escritorio\Documentos\PROYECTO-WEB-PH2024\PlasticHouseWebAPI\WebAPI.DATAS\obj\Debug\net8.0\ref\WebAPI.DATAS.dll
+C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.DATAS\bin\Debug\net8.0\WebAPI.DATAS.deps.json
+C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.DATAS\bin\Debug\net8.0\WebAPI.DATAS.dll
+C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.DATAS\bin\Debug\net8.0\WebAPI.DATAS.pdb
+C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.DATAS\bin\Debug\net8.0\WebAPI.MODEL.dll
+C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.DATAS\bin\Debug\net8.0\WebAPI.MODEL.pdb
+C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.DATAS.csproj.AssemblyReference.cache
+C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.DATAS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.DATAS.AssemblyInfoInputs.cache
+C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.DATAS.AssemblyInfo.cs
+C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.DATAS.csproj.CoreCompileInputs.cache
+C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.D.ECE2C779.Up2Date
+C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.DATAS.dll
+C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.DATAS\obj\Debug\net8.0\refint\WebAPI.DATAS.dll
+C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.DATAS\obj\Debug\net8.0\WebAPI.DATAS.pdb
+C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.DATAS\obj\Debug\net8.0\ref\WebAPI.DATAS.dll
