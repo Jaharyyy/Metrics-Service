@@ -14,9 +14,10 @@ namespace WebAPI.MODEL
         public string Direccion { get; set; }
         public string Telefono_Negocio { get; set; }
         public DateTime Fecha { get; set; }
-        public string Descripcion { get; set; }
+        public string Descripcion { get; set; } = string.Empty; 
         public int Id_Productos { get; set; }
         public Decimal Precio_Unitario { get; set; }
         public decimal Total { get; set; }
+        public string Secret { get; set; } = string.Empty;
     }
 }

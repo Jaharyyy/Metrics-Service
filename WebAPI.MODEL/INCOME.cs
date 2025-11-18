@@ -14,5 +14,6 @@ namespace WebAPI.MODEL
         public DateTime Fecha_Venta { get; set; }
         public decimal Cantidad_Venta { get; set; }
         public int Proveedor_Id { get; set; }
+        public string Secret { get; set; } = string.Empty;
     }
 }

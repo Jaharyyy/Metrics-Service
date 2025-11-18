@@ -12,9 +12,10 @@ namespace WebAPI.MODEL
         public int Id_Factura { get; set; }
         public int Id_venta { get; set; }
         public string Nombre_Negocio { get; set; }
-        public string Direccion { get; set; }
+        public string Direccion { get; set; } = string.Empty;
         public string Telefono_Negocio { get; set; }
         public DateTime Fecha { get; set; }
+        public string Secret { get; set; } = string.Empty;
     }
     }
     public class NodoINVOICE

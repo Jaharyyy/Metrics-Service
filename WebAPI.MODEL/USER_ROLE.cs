@@ -14,6 +14,7 @@ namespace WebAPI.MODEL
         public USERS User { get; set; }
         public int Id_Rol { get; set; }
         public ROLE Role { get; set; }
+        public string Secret { get; set; } = string.Empty;
 
     }
 }

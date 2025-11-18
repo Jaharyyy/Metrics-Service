@@ -12,6 +12,7 @@ namespace WebAPI.MODEL.DTO
             public HttpStatusCode StatusCode { get; set; }
             public bool Result { get; set; }
             public List<string> Message { get; set; }
+        public string Secret { get; set; } = string.Empty;
 
     }
 

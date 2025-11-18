@@ -19,5 +19,6 @@ namespace WebAPI.MODEL
         public decimal Precio_venta { get; set; }
         public int Stock_Inicial { get; set; }
         public int Stock_actual { get; set; }
+        public string Secret { get; set; } = string.Empty;
     }
 }

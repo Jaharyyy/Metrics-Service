@@ -1,106 +1,142 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\",
+  "WorkspaceRootPath": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|c:\\users\\navi\\onedrive\\escritorio\\plastichousewebapi tarea\\plastichousewebapi\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|solutionrelative:plastichousewebapi\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\plastichousewebapi\\controllers\\metriccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|solutionrelative:plastichousewebapi\\controllers\\metriccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9B1A6DFA-D37E-4F4F-A768-7AB9D23E6D96}|WebAPI.DATAS\\WebAPI.DATAS.csproj|c:\\users\\navi\\onedrive\\escritorio\\plastichousewebapi tarea\\webapi.datas\\repository\\productsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9B1A6DFA-D37E-4F4F-A768-7AB9D23E6D96}|WebAPI.DATAS\\WebAPI.DATAS.csproj|solutionrelative:webapi.datas\\repository\\productsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\plastichousewebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|solutionrelative:plastichousewebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|c:\\users\\navi\\onedrive\\escritorio\\plastichousewebapi tarea\\plastichousewebapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|solutionrelative:plastichousewebapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\plastichousewebapi\\aplication\\midleware\\tokneusemiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|solutionrelative:plastichousewebapi\\aplication\\midleware\\tokneusemiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|c:\\users\\navi\\onedrive\\escritorio\\plastichousewebapi tarea\\webapi.model\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|solutionrelative:webapi.model\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9B1A6DFA-D37E-4F4F-A768-7AB9D23E6D96}|WebAPI.DATAS\\WebAPI.DATAS.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\webapi.datas\\repository\\tokenuse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1A6DFA-D37E-4F4F-A768-7AB9D23E6D96}|WebAPI.DATAS\\WebAPI.DATAS.csproj|solutionrelative:webapi.datas\\repository\\tokenuse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|c:\\users\\navi\\onedrive\\escritorio\\plastichousewebapi tarea\\webapi.model\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|solutionrelative:webapi.model\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9B1A6DFA-D37E-4F4F-A768-7AB9D23E6D96}|WebAPI.DATAS\\WebAPI.DATAS.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\webapi.datas\\repository\\salesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1A6DFA-D37E-4F4F-A768-7AB9D23E6D96}|WebAPI.DATAS\\WebAPI.DATAS.csproj|solutionrelative:webapi.datas\\repository\\salesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|c:\\users\\navi\\onedrive\\escritorio\\plastichousewebapi tarea\\plastichousewebapi\\controllers\\invoicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|solutionrelative:plastichousewebapi\\controllers\\invoicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\webapi.model\\repositories\\itokenuse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|solutionrelative:webapi.model\\repositories\\itokenuse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9B1A6DFA-D37E-4F4F-A768-7AB9D23E6D96}|WebAPI.DATAS\\WebAPI.DATAS.csproj|c:\\users\\navi\\onedrive\\escritorio\\plastichousewebapi tarea\\webapi.datas\\repository\\invoicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9B1A6DFA-D37E-4F4F-A768-7AB9D23E6D96}|WebAPI.DATAS\\WebAPI.DATAS.csproj|solutionrelative:webapi.datas\\repository\\invoicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\webapi.model\\model\\tokenuse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|solutionrelative:webapi.model\\model\\tokenuse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|c:\\users\\navi\\onedrive\\escritorio\\plastichousewebapi tarea\\webapi.model\\employees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|solutionrelative:webapi.model\\employees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\webapi.model\\repositories\\ifailtryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|solutionrelative:webapi.model\\repositories\\ifailtryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|c:\\users\\navi\\onedrive\\escritorio\\plastichousewebapi tarea\\plastichousewebapi\\plastichousewebapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "AbsoluteMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\plastichousewebapi\\aplication\\midleware\\failtrymiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|solutionrelative:plastichousewebapi\\aplication\\midleware\\failtrymiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1A6DFA-D37E-4F4F-A768-7AB9D23E6D96}|WebAPI.DATAS\\WebAPI.DATAS.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\webapi.datas\\repository\\failtryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1A6DFA-D37E-4F4F-A768-7AB9D23E6D96}|WebAPI.DATAS\\WebAPI.DATAS.csproj|solutionrelative:webapi.datas\\repository\\failtryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\webapi.model\\model\\failtrymetrics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|solutionrelative:webapi.model\\model\\failtrymetrics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\plastichousewebapi\\aplication\\midleware\\timeresponsemiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|solutionrelative:plastichousewebapi\\aplication\\midleware\\timeresponsemiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1A6DFA-D37E-4F4F-A768-7AB9D23E6D96}|WebAPI.DATAS\\WebAPI.DATAS.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\webapi.datas\\repository\\responsetimerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1A6DFA-D37E-4F4F-A768-7AB9D23E6D96}|WebAPI.DATAS\\WebAPI.DATAS.csproj|solutionrelative:webapi.datas\\repository\\responsetimerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\webapi.model\\repositories\\iresponsetime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|solutionrelative:webapi.model\\repositories\\iresponsetime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\webapi.model\\model\\responsetimemetric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|solutionrelative:webapi.model\\model\\responsetimemetric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\plastichousewebapi\\aplication\\midleware\\requestmetricmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|solutionrelative:plastichousewebapi\\aplication\\midleware\\requestmetricmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1A6DFA-D37E-4F4F-A768-7AB9D23E6D96}|WebAPI.DATAS\\WebAPI.DATAS.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\webapi.datas\\repository\\requestmetricrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1A6DFA-D37E-4F4F-A768-7AB9D23E6D96}|WebAPI.DATAS\\WebAPI.DATAS.csproj|solutionrelative:webapi.datas\\repository\\requestmetricrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\webapi.model\\repositories\\irequestmetricrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|solutionrelative:webapi.model\\repositories\\irequestmetricrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\webapi.model\\model\\requestmetrics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|solutionrelative:webapi.model\\model\\requestmetrics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\plastichousewebapi\\aplication\\services\\pingmetricsservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|solutionrelative:plastichousewebapi\\aplication\\services\\pingmetricsservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\plastichousewebapi\\aplication\\services\\memorymetricsservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|solutionrelative:plastichousewebapi\\aplication\\services\\memorymetricsservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1A6DFA-D37E-4F4F-A768-7AB9D23E6D96}|WebAPI.DATAS\\WebAPI.DATAS.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\webapi.datas\\repository\\pingmetricsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1A6DFA-D37E-4F4F-A768-7AB9D23E6D96}|WebAPI.DATAS\\WebAPI.DATAS.csproj|solutionrelative:webapi.datas\\repository\\pingmetricsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\webapi.model\\repositories\\ipingmetricsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|solutionrelative:webapi.model\\repositories\\ipingmetricsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\webapi.model\\model\\pingmetrics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|solutionrelative:webapi.model\\model\\pingmetrics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\webapi.model\\model\\memorymetrics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|solutionrelative:webapi.model\\model\\memorymetrics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1A6DFA-D37E-4F4F-A768-7AB9D23E6D96}|WebAPI.DATAS\\WebAPI.DATAS.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\webapi.datas\\repository\\memorymetricsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1A6DFA-D37E-4F4F-A768-7AB9D23E6D96}|WebAPI.DATAS\\WebAPI.DATAS.csproj|solutionrelative:webapi.datas\\repository\\memorymetricsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\webapi.model\\repositories\\imemorymetricsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|solutionrelative:webapi.model\\repositories\\imemorymetricsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1A6DFA-D37E-4F4F-A768-7AB9D23E6D96}|WebAPI.DATAS\\WebAPI.DATAS.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\webapi.datas\\repository\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1A6DFA-D37E-4F4F-A768-7AB9D23E6D96}|WebAPI.DATAS\\WebAPI.DATAS.csproj|solutionrelative:webapi.datas\\repository\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\plastichousewebapi\\healthychecks\\memoryhealthcheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|solutionrelative:plastichousewebapi\\healthychecks\\memoryhealthcheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\plastichousewebapi\\configuration\\memorymetricssettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|solutionrelative:plastichousewebapi\\configuration\\memorymetricssettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1A6DFA-D37E-4F4F-A768-7AB9D23E6D96}|WebAPI.DATAS\\WebAPI.DATAS.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\webapi.datas\\persistence\\mongodb\\mongodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1A6DFA-D37E-4F4F-A768-7AB9D23E6D96}|WebAPI.DATAS\\WebAPI.DATAS.csproj|solutionrelative:webapi.datas\\persistence\\mongodb\\mongodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1A6DFA-D37E-4F4F-A768-7AB9D23E6D96}|WebAPI.DATAS\\WebAPI.DATAS.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\webapi.datas\\configuration\\mongodbsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1A6DFA-D37E-4F4F-A768-7AB9D23E6D96}|WebAPI.DATAS\\WebAPI.DATAS.csproj|solutionrelative:webapi.datas\\configuration\\mongodbsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\plastichousewebapi\\controllers\\salescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|solutionrelative:plastichousewebapi\\controllers\\salescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|c:\\users\\latitude\\desktop\\apirest repo\\official-api\\plastichousewebapi\\plastichousewebapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
       "RelativeMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|solutionrelative:plastichousewebapi\\plastichousewebapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|c:\\users\\navi\\onedrive\\escritorio\\plastichousewebapi tarea\\plastichousewebapi\\plastichousewebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|solutionrelative:plastichousewebapi\\plastichousewebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|c:\\users\\navi\\onedrive\\escritorio\\plastichousewebapi tarea\\webapi.model\\dto\\employeesresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|solutionrelative:webapi.model\\dto\\employeesresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|c:\\users\\navi\\onedrive\\escritorio\\plastichousewebapi tarea\\webapi.model\\dto\\employeesregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|solutionrelative:webapi.model\\dto\\employeesregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|c:\\users\\navi\\onedrive\\escritorio\\plastichousewebapi tarea\\webapi.model\\dto\\userregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|solutionrelative:webapi.model\\dto\\userregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|c:\\users\\navi\\onedrive\\escritorio\\plastichousewebapi tarea\\webapi.model\\dto\\userresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|solutionrelative:webapi.model\\dto\\userresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|c:\\users\\navi\\onedrive\\escritorio\\plastichousewebapi tarea\\webapi.model\\dto\\userroledto .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|solutionrelative:webapi.model\\dto\\userroledto .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|c:\\users\\navi\\onedrive\\escritorio\\plastichousewebapi tarea\\webapi.model\\dto\\roleresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|solutionrelative:webapi.model\\dto\\roleresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|c:\\users\\navi\\onedrive\\escritorio\\plastichousewebapi tarea\\webapi.model\\dto\\userlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|solutionrelative:webapi.model\\dto\\userlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|c:\\users\\navi\\onedrive\\escritorio\\plastichousewebapi tarea\\webapi.model\\security\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|solutionrelative:webapi.model\\security\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|c:\\users\\navi\\onedrive\\escritorio\\plastichousewebapi tarea\\plastichousewebapi\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{38ECC2E1-209E-4D55-AD2D-7F9775905B4A}|PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj|solutionrelative:plastichousewebapi\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|c:\\users\\navi\\onedrive\\escritorio\\plastichousewebapi tarea\\webapi.model\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|solutionrelative:webapi.model\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|c:\\users\\navi\\onedrive\\escritorio\\plastichousewebapi tarea\\webapi.model\\user_role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|solutionrelative:webapi.model\\user_role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|c:\\users\\navi\\onedrive\\escritorio\\plastichousewebapi tarea\\webapi.model\\configuration\\jwtconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|solutionrelative:webapi.model\\configuration\\jwtconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|c:\\users\\navi\\onedrive\\escritorio\\plastichousewebapi tarea\\webapi.model\\dto\\createsaledetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C4AFBC0B-4927-4B7B-975A-D2338B1802DD}|WebAPI.MODEL\\WebAPI.MODEL.csproj|solutionrelative:webapi.model\\dto\\createsaledetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9B1A6DFA-D37E-4F4F-A768-7AB9D23E6D96}|WebAPI.DATAS\\WebAPI.DATAS.csproj|c:\\users\\navi\\onedrive\\escritorio\\plastichousewebapi tarea\\webapi.datas\\security\\customclaimsprincipalfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9B1A6DFA-D37E-4F4F-A768-7AB9D23E6D96}|WebAPI.DATAS\\WebAPI.DATAS.csproj|solutionrelative:webapi.datas\\security\\customclaimsprincipalfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9B1A6DFA-D37E-4F4F-A768-7AB9D23E6D96}|WebAPI.DATAS\\WebAPI.DATAS.csproj|c:\\users\\navi\\onedrive\\escritorio\\plastichousewebapi tarea\\webapi.datas\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9B1A6DFA-D37E-4F4F-A768-7AB9D23E6D96}|WebAPI.DATAS\\WebAPI.DATAS.csproj|solutionrelative:webapi.datas\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -110,8 +146,21 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 32,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "SalesController.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\Controllers\\SalesController.cs",
+              "RelativeDocumentMoniker": "PlasticHouseWebAPI\\Controllers\\SalesController.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\Controllers\\SalesController.cs",
+              "RelativeToolTip": "PlasticHouseWebAPI\\Controllers\\SalesController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAIwC8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T13:38:33.911Z",
+              "IsPinned": true
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
@@ -122,304 +171,400 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "EmployeesController.cs",
-              "DocumentMoniker": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\PlasticHouseWebAPI\\Controllers\\EmployeesController.cs",
-              "RelativeDocumentMoniker": "PlasticHouseWebAPI\\Controllers\\EmployeesController.cs",
-              "ToolTip": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\PlasticHouseWebAPI\\Controllers\\EmployeesController.cs",
-              "RelativeToolTip": "PlasticHouseWebAPI\\Controllers\\EmployeesController.cs",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAAwEAAAAALAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-18T04:17:05.907Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "ProductsController.cs",
-              "DocumentMoniker": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\PlasticHouseWebAPI\\Controllers\\ProductsController.cs",
-              "RelativeDocumentMoniker": "PlasticHouseWebAPI\\Controllers\\ProductsController.cs",
-              "ToolTip": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\PlasticHouseWebAPI\\Controllers\\ProductsController.cs",
-              "RelativeToolTip": "PlasticHouseWebAPI\\Controllers\\ProductsController.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAAtAAAAAAAAAA==",
+              "Title": "TokneUseMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\Aplication\\MidleWare\\TokneUseMiddleware.cs",
+              "RelativeDocumentMoniker": "PlasticHouseWebAPI\\Aplication\\MidleWare\\TokneUseMiddleware.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\Aplication\\MidleWare\\TokneUseMiddleware.cs",
+              "RelativeToolTip": "PlasticHouseWebAPI\\Aplication\\MidleWare\\TokneUseMiddleware.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAqwD4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-17T23:17:30.746Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "INVENTORY.cs",
-              "DocumentMoniker": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\INVENTORY.cs",
-              "RelativeDocumentMoniker": "WebAPI.MODEL\\INVENTORY.cs",
-              "ToolTip": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\INVENTORY.cs",
-              "RelativeToolTip": "WebAPI.MODEL\\INVENTORY.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-06T19:54:10.034Z"
+              "WhenOpened": "2025-11-18T04:15:39.228Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "PRODUCTS.cs",
-              "DocumentMoniker": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\PRODUCTS.cs",
-              "RelativeDocumentMoniker": "WebAPI.MODEL\\PRODUCTS.cs",
-              "ToolTip": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\PRODUCTS.cs",
-              "RelativeToolTip": "WebAPI.MODEL\\PRODUCTS.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAwwAwAAAAzAAAAAAAAAA==",
+              "Title": "SalesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.DATAS\\Repository\\SalesRepository.cs",
+              "RelativeDocumentMoniker": "WebAPI.DATAS\\Repository\\SalesRepository.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.DATAS\\Repository\\SalesRepository.cs",
+              "RelativeToolTip": "WebAPI.DATAS\\Repository\\SalesRepository.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-24T16:22:02.872Z"
+              "WhenOpened": "2025-11-18T04:14:35.072Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "InvoiceREPOSITORY.cs",
-              "DocumentMoniker": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.DATAS\\Repository\\InvoiceREPOSITORY.cs",
-              "RelativeDocumentMoniker": "WebAPI.DATAS\\Repository\\InvoiceREPOSITORY.cs",
-              "ToolTip": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.DATAS\\Repository\\InvoiceREPOSITORY.cs",
-              "RelativeToolTip": "WebAPI.DATAS\\Repository\\InvoiceREPOSITORY.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "TokenUse.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.DATAS\\Repository\\TokenUse.cs",
+              "RelativeDocumentMoniker": "WebAPI.DATAS\\Repository\\TokenUse.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.DATAS\\Repository\\TokenUse.cs",
+              "RelativeToolTip": "WebAPI.DATAS\\Repository\\TokenUse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-06T19:41:36.422Z"
+              "WhenOpened": "2025-11-18T04:06:24.342Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "InvoiceController.cs",
-              "DocumentMoniker": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\PlasticHouseWebAPI\\Controllers\\InvoiceController.cs",
-              "RelativeDocumentMoniker": "PlasticHouseWebAPI\\Controllers\\InvoiceController.cs",
-              "ToolTip": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\PlasticHouseWebAPI\\Controllers\\InvoiceController.cs",
-              "RelativeToolTip": "PlasticHouseWebAPI\\Controllers\\InvoiceController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "ITokenUse.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\Repositories\\ITokenUse.cs",
+              "RelativeDocumentMoniker": "WebAPI.MODEL\\Repositories\\ITokenUse.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\Repositories\\ITokenUse.cs",
+              "RelativeToolTip": "WebAPI.MODEL\\Repositories\\ITokenUse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-16T06:38:39.387Z"
+              "WhenOpened": "2025-11-18T04:05:58.287Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ProductsREPOSITORY.cs",
-              "DocumentMoniker": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.DATAS\\Repository\\ProductsREPOSITORY.cs",
-              "RelativeDocumentMoniker": "WebAPI.DATAS\\Repository\\ProductsREPOSITORY.cs",
-              "ToolTip": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.DATAS\\Repository\\ProductsREPOSITORY.cs",
-              "RelativeToolTip": "WebAPI.DATAS\\Repository\\ProductsREPOSITORY.cs",
-              "ViewState": "AgIAAGQAAAAAAAAAAAAqwBwAAABDAAAAAAAAAA==",
+              "DocumentIndex": 6,
+              "Title": "TokenUse.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\Model\\TokenUse.cs",
+              "RelativeDocumentMoniker": "WebAPI.MODEL\\Model\\TokenUse.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\Model\\TokenUse.cs",
+              "RelativeToolTip": "WebAPI.MODEL\\Model\\TokenUse.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwBQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-17T23:18:31.518Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "EMPLOYEES.cs",
-              "DocumentMoniker": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\EMPLOYEES.cs",
-              "RelativeDocumentMoniker": "WebAPI.MODEL\\EMPLOYEES.cs",
-              "ToolTip": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\EMPLOYEES.cs",
-              "RelativeToolTip": "WebAPI.MODEL\\EMPLOYEES.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-27T19:25:13.843Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "PlasticHouseWebAPI.csproj",
-              "DocumentMoniker": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj",
-              "RelativeDocumentMoniker": "PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj",
-              "ToolTip": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj",
-              "RelativeToolTip": "PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-05-27T21:36:20.051Z"
+              "WhenOpened": "2025-11-18T04:05:31.313Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "PlasticHouseWebAPI.http",
-              "DocumentMoniker": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\PlasticHouseWebAPI\\PlasticHouseWebAPI.http",
-              "RelativeDocumentMoniker": "PlasticHouseWebAPI\\PlasticHouseWebAPI.http",
-              "ToolTip": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\PlasticHouseWebAPI\\PlasticHouseWebAPI.http",
-              "RelativeToolTip": "PlasticHouseWebAPI\\PlasticHouseWebAPI.http",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
-              "WhenOpened": "2025-05-27T21:36:30.27Z"
+              "Title": "FailTryMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\Aplication\\MidleWare\\FailTryMiddleware.cs",
+              "RelativeDocumentMoniker": "PlasticHouseWebAPI\\Aplication\\MidleWare\\FailTryMiddleware.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\Aplication\\MidleWare\\FailTryMiddleware.cs",
+              "RelativeToolTip": "PlasticHouseWebAPI\\Aplication\\MidleWare\\FailTryMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T03:56:16.25Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "EmployeesRegisterDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\DTO\\EmployeesRegisterDTO.cs",
-              "RelativeDocumentMoniker": "WebAPI.MODEL\\DTO\\EmployeesRegisterDTO.cs",
-              "ToolTip": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\DTO\\EmployeesRegisterDTO.cs",
-              "RelativeToolTip": "WebAPI.MODEL\\DTO\\EmployeesRegisterDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAADAAAAAAAAAA==",
+              "DocumentIndex": 9,
+              "Title": "FailTryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.DATAS\\Repository\\FailTryRepository.cs",
+              "RelativeDocumentMoniker": "WebAPI.DATAS\\Repository\\FailTryRepository.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.DATAS\\Repository\\FailTryRepository.cs",
+              "RelativeToolTip": "WebAPI.DATAS\\Repository\\FailTryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-26T20:20:14.079Z"
+              "WhenOpened": "2025-11-18T03:54:57.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IFailTryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\Repositories\\IFailTryRepository.cs",
+              "RelativeDocumentMoniker": "WebAPI.MODEL\\Repositories\\IFailTryRepository.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\Repositories\\IFailTryRepository.cs",
+              "RelativeToolTip": "WebAPI.MODEL\\Repositories\\IFailTryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T03:54:28.776Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "EmployeesResponseDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\DTO\\EmployeesResponseDTO.cs",
-              "RelativeDocumentMoniker": "WebAPI.MODEL\\DTO\\EmployeesResponseDTO.cs",
-              "ToolTip": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\DTO\\EmployeesResponseDTO.cs",
-              "RelativeToolTip": "WebAPI.MODEL\\DTO\\EmployeesResponseDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Title": "FailTryMetrics.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\Model\\FailTryMetrics.cs",
+              "RelativeDocumentMoniker": "WebAPI.MODEL\\Model\\FailTryMetrics.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\Model\\FailTryMetrics.cs",
+              "RelativeToolTip": "WebAPI.MODEL\\Model\\FailTryMetrics.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-26T20:07:23.556Z"
+              "WhenOpened": "2025-11-18T03:53:37.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TimeResponseMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\Aplication\\MidleWare\\TimeResponseMiddleware.cs",
+              "RelativeDocumentMoniker": "PlasticHouseWebAPI\\Aplication\\MidleWare\\TimeResponseMiddleware.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\Aplication\\MidleWare\\TimeResponseMiddleware.cs",
+              "RelativeToolTip": "PlasticHouseWebAPI\\Aplication\\MidleWare\\TimeResponseMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T03:43:51.493Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
-              "Title": "UserRegisterDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\DTO\\UserRegisterDTO.cs",
-              "RelativeDocumentMoniker": "WebAPI.MODEL\\DTO\\UserRegisterDTO.cs",
-              "ToolTip": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\DTO\\UserRegisterDTO.cs",
-              "RelativeToolTip": "WebAPI.MODEL\\DTO\\UserRegisterDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "ResponseTimeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.DATAS\\Repository\\ResponseTimeRepository.cs",
+              "RelativeDocumentMoniker": "WebAPI.DATAS\\Repository\\ResponseTimeRepository.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.DATAS\\Repository\\ResponseTimeRepository.cs",
+              "RelativeToolTip": "WebAPI.DATAS\\Repository\\ResponseTimeRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA3wB8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-26T20:18:09.687Z"
+              "WhenOpened": "2025-11-18T03:43:10.16Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 13,
-              "Title": "UserResponseDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\DTO\\UserResponseDTO.cs",
-              "RelativeDocumentMoniker": "WebAPI.MODEL\\DTO\\UserResponseDTO.cs",
-              "ToolTip": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\DTO\\UserResponseDTO.cs",
-              "RelativeToolTip": "WebAPI.MODEL\\DTO\\UserResponseDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "IResponseTime.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\Repositories\\IResponseTime.cs",
+              "RelativeDocumentMoniker": "WebAPI.MODEL\\Repositories\\IResponseTime.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\Repositories\\IResponseTime.cs",
+              "RelativeToolTip": "WebAPI.MODEL\\Repositories\\IResponseTime.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-26T20:18:12.076Z"
+              "WhenOpened": "2025-11-18T03:42:35.026Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 14,
-              "Title": "UserRoleDTO .cs",
-              "DocumentMoniker": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\DTO\\UserRoleDTO .cs",
-              "RelativeDocumentMoniker": "WebAPI.MODEL\\DTO\\UserRoleDTO .cs",
-              "ToolTip": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\DTO\\UserRoleDTO .cs",
-              "RelativeToolTip": "WebAPI.MODEL\\DTO\\UserRoleDTO .cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Title": "ResponseTimeMetric.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\Model\\ResponseTimeMetric.cs",
+              "RelativeDocumentMoniker": "WebAPI.MODEL\\Model\\ResponseTimeMetric.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\Model\\ResponseTimeMetric.cs",
+              "RelativeToolTip": "WebAPI.MODEL\\Model\\ResponseTimeMetric.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-26T20:17:30.052Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "UserLoginDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\DTO\\UserLoginDTO.cs",
-              "RelativeDocumentMoniker": "WebAPI.MODEL\\DTO\\UserLoginDTO.cs",
-              "ToolTip": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\DTO\\UserLoginDTO.cs",
-              "RelativeToolTip": "WebAPI.MODEL\\DTO\\UserLoginDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-26T20:05:56.955Z"
+              "WhenOpened": "2025-11-18T03:20:31.216Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 15,
-              "Title": "RoleResponseDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\DTO\\RoleResponseDTO.cs",
-              "RelativeDocumentMoniker": "WebAPI.MODEL\\DTO\\RoleResponseDTO.cs",
-              "ToolTip": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\DTO\\RoleResponseDTO.cs",
-              "RelativeToolTip": "WebAPI.MODEL\\DTO\\RoleResponseDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "RequestMetricMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\Aplication\\MidleWare\\RequestMetricMiddleware.cs",
+              "RelativeDocumentMoniker": "PlasticHouseWebAPI\\Aplication\\MidleWare\\RequestMetricMiddleware.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\Aplication\\MidleWare\\RequestMetricMiddleware.cs",
+              "RelativeToolTip": "PlasticHouseWebAPI\\Aplication\\MidleWare\\RequestMetricMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-26T20:05:40.744Z"
+              "WhenOpened": "2025-11-18T03:05:18.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RequestMETRICRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.DATAS\\Repository\\RequestMETRICRepository.cs",
+              "RelativeDocumentMoniker": "WebAPI.DATAS\\Repository\\RequestMETRICRepository.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.DATAS\\Repository\\RequestMETRICRepository.cs",
+              "RelativeToolTip": "WebAPI.DATAS\\Repository\\RequestMETRICRepository.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T03:04:10.291Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 17,
-              "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\Security\\ApplicationDbContext.cs",
-              "RelativeDocumentMoniker": "WebAPI.MODEL\\Security\\ApplicationDbContext.cs",
-              "ToolTip": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\Security\\ApplicationDbContext.cs",
-              "RelativeToolTip": "WebAPI.MODEL\\Security\\ApplicationDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAARAAAAAAAAAA==",
+              "Title": "IRequestMetricRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\Repositories\\IRequestMetricRepository.cs",
+              "RelativeDocumentMoniker": "WebAPI.MODEL\\Repositories\\IRequestMetricRepository.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\Repositories\\IRequestMetricRepository.cs",
+              "RelativeToolTip": "WebAPI.MODEL\\Repositories\\IRequestMetricRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-16T06:36:42.154Z"
+              "WhenOpened": "2025-11-18T03:03:32.906Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 18,
-              "Title": "CategoriesController.cs",
-              "DocumentMoniker": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\PlasticHouseWebAPI\\Controllers\\CategoriesController.cs",
-              "RelativeDocumentMoniker": "PlasticHouseWebAPI\\Controllers\\CategoriesController.cs",
-              "ToolTip": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\PlasticHouseWebAPI\\Controllers\\CategoriesController.cs",
-              "RelativeToolTip": "PlasticHouseWebAPI\\Controllers\\CategoriesController.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBQAAAAuAAAAAAAAAA==",
+              "Title": "RequestMetrics.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\Model\\RequestMetrics.cs",
+              "RelativeDocumentMoniker": "WebAPI.MODEL\\Model\\RequestMetrics.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\Model\\RequestMetrics.cs",
+              "RelativeToolTip": "WebAPI.MODEL\\Model\\RequestMetrics.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-16T06:37:52.339Z"
+              "WhenOpened": "2025-11-18T03:02:51.193Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 19,
-              "Title": "CATEGORY.cs",
-              "DocumentMoniker": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\CATEGORY.cs",
-              "RelativeDocumentMoniker": "WebAPI.MODEL\\CATEGORY.cs",
-              "ToolTip": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\CATEGORY.cs",
-              "RelativeToolTip": "WebAPI.MODEL\\CATEGORY.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
+              "Title": "PingMetricsServices.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\Aplication\\Services\\PingMetricsServices.cs",
+              "RelativeDocumentMoniker": "PlasticHouseWebAPI\\Aplication\\Services\\PingMetricsServices.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\Aplication\\Services\\PingMetricsServices.cs",
+              "RelativeToolTip": "PlasticHouseWebAPI\\Aplication\\Services\\PingMetricsServices.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwC4AAABDAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-15T00:25:10.487Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "USER_ROLE.cs",
-              "DocumentMoniker": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\USER_ROLE.cs",
-              "RelativeDocumentMoniker": "WebAPI.MODEL\\USER_ROLE.cs",
-              "ToolTip": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\USER_ROLE.cs",
-              "RelativeToolTip": "WebAPI.MODEL\\USER_ROLE.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-24T22:42:33.717Z"
+              "WhenOpened": "2025-11-18T02:35:42.046Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 21,
-              "Title": "JwtConfig.cs",
-              "DocumentMoniker": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\Configuration\\JwtConfig.cs",
-              "RelativeDocumentMoniker": "WebAPI.MODEL\\Configuration\\JwtConfig.cs",
-              "ToolTip": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\Configuration\\JwtConfig.cs",
-              "RelativeToolTip": "WebAPI.MODEL\\Configuration\\JwtConfig.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "PingMetricsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.DATAS\\Repository\\PingMetricsRepository.cs",
+              "RelativeDocumentMoniker": "WebAPI.DATAS\\Repository\\PingMetricsRepository.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.DATAS\\Repository\\PingMetricsRepository.cs",
+              "RelativeToolTip": "WebAPI.DATAS\\Repository\\PingMetricsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-16T06:37:04.314Z"
+              "WhenOpened": "2025-11-18T02:35:05.083Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 22,
-              "Title": "CreateSaleDetailDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\DTO\\CreateSaleDetailDTO.cs",
-              "RelativeDocumentMoniker": "WebAPI.MODEL\\DTO\\CreateSaleDetailDTO.cs",
-              "ToolTip": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\DTO\\CreateSaleDetailDTO.cs",
-              "RelativeToolTip": "WebAPI.MODEL\\DTO\\CreateSaleDetailDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "IPingMetricsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\Repositories\\IPingMetricsRepository.cs",
+              "RelativeDocumentMoniker": "WebAPI.MODEL\\Repositories\\IPingMetricsRepository.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\Repositories\\IPingMetricsRepository.cs",
+              "RelativeToolTip": "WebAPI.MODEL\\Repositories\\IPingMetricsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-16T06:36:52.964Z"
+              "WhenOpened": "2025-11-18T02:34:25.012Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 23,
-              "Title": "CustomClaimsPrincipalFactory.cs",
-              "DocumentMoniker": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.DATAS\\Security\\CustomClaimsPrincipalFactory.cs",
-              "RelativeDocumentMoniker": "WebAPI.DATAS\\Security\\CustomClaimsPrincipalFactory.cs",
-              "ToolTip": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.DATAS\\Security\\CustomClaimsPrincipalFactory.cs",
-              "RelativeToolTip": "WebAPI.DATAS\\Security\\CustomClaimsPrincipalFactory.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "PingMetrics.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\Model\\PingMetrics.cs",
+              "RelativeDocumentMoniker": "WebAPI.MODEL\\Model\\PingMetrics.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\Model\\PingMetrics.cs",
+              "RelativeToolTip": "WebAPI.MODEL\\Model\\PingMetrics.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-16T06:36:29.435Z"
+              "WhenOpened": "2025-11-18T02:33:41.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.DATAS\\Repository\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "WebAPI.DATAS\\Repository\\CategoryRepository.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.DATAS\\Repository\\CategoryRepository.cs",
+              "RelativeToolTip": "WebAPI.DATAS\\Repository\\CategoryRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T02:03:47.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IMemoryMetricsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\Repositories\\IMemoryMetricsRepository.cs",
+              "RelativeDocumentMoniker": "WebAPI.MODEL\\Repositories\\IMemoryMetricsRepository.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\Repositories\\IMemoryMetricsRepository.cs",
+              "RelativeToolTip": "WebAPI.MODEL\\Repositories\\IMemoryMetricsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T01:56:26.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "MemoryHealthCheck.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\HealthyChecks\\MemoryHealthCheck.cs",
+              "RelativeDocumentMoniker": "PlasticHouseWebAPI\\HealthyChecks\\MemoryHealthCheck.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\HealthyChecks\\MemoryHealthCheck.cs",
+              "RelativeToolTip": "PlasticHouseWebAPI\\HealthyChecks\\MemoryHealthCheck.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T01:41:03.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "MemoryMetricsSettings.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\Configuration\\MemoryMetricsSettings.cs",
+              "RelativeDocumentMoniker": "PlasticHouseWebAPI\\Configuration\\MemoryMetricsSettings.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\Configuration\\MemoryMetricsSettings.cs",
+              "RelativeToolTip": "PlasticHouseWebAPI\\Configuration\\MemoryMetricsSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T01:39:28.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MemoryMetricsServices.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\Aplication\\Services\\MemoryMetricsServices.cs",
+              "RelativeDocumentMoniker": "PlasticHouseWebAPI\\Aplication\\Services\\MemoryMetricsServices.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\Aplication\\Services\\MemoryMetricsServices.cs",
+              "RelativeToolTip": "PlasticHouseWebAPI\\Aplication\\Services\\MemoryMetricsServices.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAADgv0AAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T01:03:14.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MemoryMetricsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.DATAS\\Repository\\MemoryMetricsRepository.cs",
+              "RelativeDocumentMoniker": "WebAPI.DATAS\\Repository\\MemoryMetricsRepository.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.DATAS\\Repository\\MemoryMetricsRepository.cs",
+              "RelativeToolTip": "WebAPI.DATAS\\Repository\\MemoryMetricsRepository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA1wBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T01:01:26.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "MongoDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.DATAS\\Persistence\\MongoDB\\MongoDBContext.cs",
+              "RelativeDocumentMoniker": "WebAPI.DATAS\\Persistence\\MongoDB\\MongoDBContext.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.DATAS\\Persistence\\MongoDB\\MongoDBContext.cs",
+              "RelativeToolTip": "WebAPI.DATAS\\Persistence\\MongoDB\\MongoDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T01:00:18.871Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 24,
-              "Title": "DBConnection.cs",
-              "DocumentMoniker": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.DATAS\\DBConnection.cs",
-              "RelativeDocumentMoniker": "WebAPI.DATAS\\DBConnection.cs",
-              "ToolTip": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.DATAS\\DBConnection.cs",
-              "RelativeToolTip": "WebAPI.DATAS\\DBConnection.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "MemoryMetrics.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\Model\\MemoryMetrics.cs",
+              "RelativeDocumentMoniker": "WebAPI.MODEL\\Model\\MemoryMetrics.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\Model\\MemoryMetrics.cs",
+              "RelativeToolTip": "WebAPI.MODEL\\Model\\MemoryMetrics.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBIAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-16T06:36:25.106Z"
+              "WhenOpened": "2025-11-18T00:57:46.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MetricController.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\Controllers\\MetricController.cs",
+              "RelativeDocumentMoniker": "PlasticHouseWebAPI\\Controllers\\MetricController.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\Controllers\\MetricController.cs",
+              "RelativeToolTip": "PlasticHouseWebAPI\\Controllers\\MetricController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAswBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T23:20:20.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "MongoDBSettings.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.DATAS\\Configuration\\MongoDBSettings.cs",
+              "RelativeDocumentMoniker": "WebAPI.DATAS\\Configuration\\MongoDBSettings.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.DATAS\\Configuration\\MongoDBSettings.cs",
+              "RelativeToolTip": "WebAPI.DATAS\\Configuration\\MongoDBSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T22:42:49.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "PlasticHouseWebAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\Program.cs",
+              "RelativeToolTip": "PlasticHouseWebAPI\\Program.cs",
+              "ViewState": "AgIAAPQAAAAAAAAAAAAQwP0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T21:33:15.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "PlasticHouseWebAPI.http",
+              "DocumentMoniker": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\PlasticHouseWebAPI.http",
+              "RelativeDocumentMoniker": "PlasticHouseWebAPI\\PlasticHouseWebAPI.http",
+              "ToolTip": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\PlasticHouseWebAPI.http",
+              "RelativeToolTip": "PlasticHouseWebAPI\\PlasticHouseWebAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-05-27T21:36:30.27Z"
             }
           ]
         }

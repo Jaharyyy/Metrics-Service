@@ -55,3 +55,16 @@ C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.MODEL\obj\Debu
 C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.MODEL\obj\Debug\net8.0\refint\WebAPI.MODEL.dll
 C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.pdb
 C:\Users\Navi\OneDrive\Escritorio\PlasticHouseWebAPI Tarea\WebAPI.MODEL\obj\Debug\net8.0\ref\WebAPI.MODEL.dll
+C:\Users\Latitude\Desktop\ApiREST Repo\OFFICIAL-API\WebAPI.MODEL\bin\Debug\net8.0\WebAPI.MODEL.deps.json
+C:\Users\Latitude\Desktop\ApiREST Repo\OFFICIAL-API\WebAPI.MODEL\bin\Debug\net8.0\WebAPI.MODEL.dll
+C:\Users\Latitude\Desktop\ApiREST Repo\OFFICIAL-API\WebAPI.MODEL\bin\Debug\net8.0\WebAPI.MODEL.pdb
+C:\Users\Latitude\Desktop\ApiREST Repo\OFFICIAL-API\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.csproj.AssemblyReference.cache
+C:\Users\Latitude\Desktop\ApiREST Repo\OFFICIAL-API\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Latitude\Desktop\ApiREST Repo\OFFICIAL-API\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.AssemblyInfoInputs.cache
+C:\Users\Latitude\Desktop\ApiREST Repo\OFFICIAL-API\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.AssemblyInfo.cs
+C:\Users\Latitude\Desktop\ApiREST Repo\OFFICIAL-API\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.csproj.CoreCompileInputs.cache
+C:\Users\Latitude\Desktop\ApiREST Repo\OFFICIAL-API\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.sourcelink.json
+C:\Users\Latitude\Desktop\ApiREST Repo\OFFICIAL-API\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.dll
+C:\Users\Latitude\Desktop\ApiREST Repo\OFFICIAL-API\WebAPI.MODEL\obj\Debug\net8.0\refint\WebAPI.MODEL.dll
+C:\Users\Latitude\Desktop\ApiREST Repo\OFFICIAL-API\WebAPI.MODEL\obj\Debug\net8.0\WebAPI.MODEL.pdb
+C:\Users\Latitude\Desktop\ApiREST Repo\OFFICIAL-API\WebAPI.MODEL\obj\Debug\net8.0\ref\WebAPI.MODEL.dll

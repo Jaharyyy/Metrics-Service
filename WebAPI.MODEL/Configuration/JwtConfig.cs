@@ -8,6 +8,6 @@ namespace WebAPI.MODEL.Configuration
 {
     public class JwtConfig
     {
-        public string Secret { get; set; }
+        public string Secret { get; set; } = string.Empty;
     }
 }

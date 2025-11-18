@@ -34,7 +34,6 @@ namespace WebAPI.DATA.REPOSITORY
                         ListCustomers.Add(new CUSTOMERS()
                         {
                             Id_Cliente = Convert.ToInt32(dataReader["Id_Cliente"]),
-                            Id_Empleados = Convert.ToInt32(dataReader["Id_Empleados"]),
                             Nombre = dataReader["Nombre"].ToString(),
                             Apellido = dataReader["Apellido"].ToString(),
                             Telefono = dataReader["Telefono"].ToString(),
@@ -45,9 +44,10 @@ namespace WebAPI.DATA.REPOSITORY
 
                     return ListCustomers;
                 }
-                catch
+                catch (Exception ex)
                 {
-                    return null;
+                    Console.WriteLine("❌ Error en seleccionarClientesPorEstado: " + ex.Message);
+                    return new List<CUSTOMERS>(); // 🔹 Devuelve lista vacía, no null
                 }
             }
         }
@@ -94,38 +94,42 @@ namespace WebAPI.DATA.REPOSITORY
         //Insertar un nuevo Registro para Cliente 
         public bool insertarClientes(CUSTOMERS cUSTOMERS)
         {
-            bool result = true;
-
             using (SqlConnection connection = new SqlConnection(DBConnection.Connect()))
             {
                 try
                 {
                     connection.Open();
 
-                    //Personalizar comando a la BD 
                     SqlCommand cmd = new SqlCommand("insertarClientes", connection);
-                    cmd.Parameters.AddWithValue("Id_Cliente", cUSTOMERS.Id_Cliente);
-                    cmd.Parameters.AddWithValue("Empleados_Id", cUSTOMERS.Id_Empleados);
-                    cmd.Parameters.AddWithValue("Nombre", cUSTOMERS.Nombre);
-                    cmd.Parameters.AddWithValue("Apellido", cUSTOMERS.Apellido);
-                    cmd.Parameters.AddWithValue("Direccion", cUSTOMERS.Direccion);
-                    cmd.Parameters.AddWithValue("Telefono", cUSTOMERS.Telefono);
-                    cmd.Parameters.AddWithValue("Estado", cUSTOMERS.Estado);
                     cmd.CommandType = CommandType.StoredProcedure;
 
-                    //Tipo de ejecucion que se hara en la BD
-                    cmd.ExecuteNonQuery();
+                    // Parámetros (solo los que usás en el SP)
+                    cmd.Parameters.AddWithValue("@Nombre", cUSTOMERS.Nombre);
+                    cmd.Parameters.AddWithValue("@Apellido", cUSTOMERS.Apellido);
+                    cmd.Parameters.AddWithValue("@Telefono", cUSTOMERS.Telefono);
+                    cmd.Parameters.AddWithValue("@Direccion", cUSTOMERS.Direccion);
+                    cmd.Parameters.AddWithValue("@Estado", cUSTOMERS.Estado);
 
-                    return result;
-                    connection.Close();
+                    // Ejecutar
+                    int rows = cmd.ExecuteNonQuery();
+
+                    // ✅ Retorna true si afectó al menos una fila
+                    return rows > 0;
                 }
-                catch
+                catch (Exception ex)
                 {
-                    result = false;
-                    return result;
+                    // 🔥 Mostrar error exacto en consola y en la respuesta de Swagger
+                    Console.WriteLine("❌ Error en insertarClientes: " + ex.Message);
+                    throw new Exception($"Error al insertar cliente: {ex.Message}", ex);
+                }
+                finally
+                {
+                    connection.Close();
                 }
             }
         }
+
+
         //Metodo para eliminar un registro de Clientes
         public bool desactivarCliente(int id)
         {
@@ -157,6 +161,34 @@ namespace WebAPI.DATA.REPOSITORY
                     SqlCommand cmd = new SqlCommand("activarCliente", connection);
                     cmd.CommandType = CommandType.StoredProcedure;
                     cmd.Parameters.AddWithValue("@Id_Cliente", id);
+                    cmd.ExecuteNonQuery();
+                    return true;
+                }
+                catch
+                {
+                    return false;
+                }
+            }
+        }
+
+
+        public bool actualizarCliente(CUSTOMERS cliente)
+        {
+            using (SqlConnection connection = new SqlConnection(DBConnection.Connect()))
+            {
+                try
+                {
+                    connection.Open();
+                    SqlCommand cmd = new SqlCommand("actualizarCliente", connection);
+                    cmd.CommandType = CommandType.StoredProcedure;
+
+                    cmd.Parameters.AddWithValue("@Id_Cliente", cliente.Id_Cliente);
+                    cmd.Parameters.AddWithValue("@Nombre", cliente.Nombre);
+                    cmd.Parameters.AddWithValue("@Apellido", cliente.Apellido);
+                    cmd.Parameters.AddWithValue("@Telefono", cliente.Telefono);
+                    cmd.Parameters.AddWithValue("@Direccion", cliente.Direccion);
+                    cmd.Parameters.AddWithValue("@Estado", cliente.Estado);
+
                     cmd.ExecuteNonQuery();
                     return true;
                 }

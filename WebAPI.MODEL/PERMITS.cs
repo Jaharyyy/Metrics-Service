@@ -9,7 +9,7 @@ namespace WebAPI.MODEL
     public class PERMITS
     {
         public int Id_Permiso { get; set; }
-        public string Nombre_Permiso { get; set; }
+        public string Nombre_Permiso { get; set; } = string.Empty;
         public int Id_Rol { get; set; }
     }
 }

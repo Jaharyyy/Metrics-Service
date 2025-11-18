@@ -8,9 +8,12 @@ namespace WebAPI.MODEL
 {
     public class CATEGORY
     {
-        public int Id_Categoria { get; set; }
-        public string Nombre_Categoria { get; set; }
-        public string Descripcion { get; set; }
+        public int Id_Categoria { get; set; } 
+        public string Nombre_Categoria { get; set; } = string.Empty;
+        public string Descripcion { get; set; } = string.Empty;
         public int Productos_Id { get; set; }
+        public string Secret { get; set; } = string.Empty;
+        public string PropertyName { get; set; } = string.Empty;
     }
+    
 }

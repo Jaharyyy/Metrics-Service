@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\WebAPI.MODEL.csproj": {}
+    "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\WebAPI.MODEL.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\WebAPI.MODEL.csproj": {
+    "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\WebAPI.MODEL.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\WebAPI.MODEL.csproj",
+        "projectUniqueName": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\WebAPI.MODEL.csproj",
         "projectName": "WebAPI.MODEL",
-        "projectPath": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\WebAPI.MODEL.csproj",
-        "packagesPath": "C:\\Users\\Navi\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\obj\\",
+        "projectPath": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\WebAPI.MODEL.csproj",
+        "packagesPath": "C:\\Users\\Latitude\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Navi\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Latitude\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -58,6 +58,10 @@
             "Microsoft.EntityFrameworkCore.SqlServer": {
               "target": "Package",
               "version": "[8.0.10, )"
+            },
+            "MongoDB.Driver": {
+              "target": "Package",
+              "version": "[3.5.0, )"
             }
           },
           "imports": [
@@ -76,7 +80,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.300/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

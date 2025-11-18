@@ -13,6 +13,7 @@ namespace WebAPI.MODEL
 
         public string Nombre_Producto { get; set; }
         public int  Stock_Unitario { get; set; }
+        public string Secret { get; set; } = string.Empty;
 
     }
 }

@@ -17,10 +17,10 @@ namespace PlasticHouseWebAPI.Controllers
         
         [Authorize(Policy = "Administrador")]
         [HttpGet("obtenerEmpleadosActivos")]
-        public List<EMPLOYEES> obtenerEmpleadosActivos()
+        public ActionResult<IEnumerable<EMPLOYEES>> obtenerEmpleadosActivos()
         {
             var empleados = EmployeesREPOSITORY.seleccionarEmpleadosPorEstado(true);
-            return empleados;
+            return Ok (empleados ?? new List<EMPLOYEES>());
         }
 
         [Authorize(Policy = "Administrador")]
@@ -34,7 +34,7 @@ namespace PlasticHouseWebAPI.Controllers
 
         [Authorize(Policy = "Administrador")]
         [HttpGet("obtenerEmpleado")]
-        public EMPLOYEES obtenerEmpleado(int id)
+        public ActionResult <EMPLOYEES> obtenerEmpleado(int id)
         {
             var eMPLOYEES = Repository.obtenerEmpleado(id);
             return eMPLOYEES;

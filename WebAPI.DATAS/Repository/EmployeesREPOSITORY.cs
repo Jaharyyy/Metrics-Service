@@ -57,7 +57,7 @@ namespace WebAPI.DATA.REPOSITORY
 
                 catch
                 {
-                    return null;
+                    return new List<EMPLOYEES>();
                 }
             }
         }

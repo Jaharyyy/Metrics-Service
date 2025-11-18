@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj": {}
+    "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj": {
+    "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj",
+        "projectUniqueName": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj",
         "projectName": "PlasticHouseWebAPI",
-        "projectPath": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj",
-        "packagesPath": "C:\\Users\\Navi\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\PlasticHouseWebAPI\\obj\\",
+        "projectPath": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\PlasticHouseWebAPI.csproj",
+        "packagesPath": "C:\\Users\\Latitude\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\PlasticHouseWebAPI\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Navi\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Latitude\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -33,11 +33,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.DATAS\\WebAPI.DATAS.csproj": {
-                "projectPath": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.DATAS\\WebAPI.DATAS.csproj"
+              "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.DATAS\\WebAPI.DATAS.csproj": {
+                "projectPath": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.DATAS\\WebAPI.DATAS.csproj"
               },
-              "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\WebAPI.MODEL.csproj": {
-                "projectPath": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\WebAPI.MODEL.csproj"
+              "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\WebAPI.MODEL.csproj": {
+                "projectPath": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\WebAPI.MODEL.csproj"
               }
             }
           }
@@ -58,9 +58,49 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
+            "AspNetCore.HealthChecks.UI.Client": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Aspose.PDF": {
+              "target": "Package",
+              "version": "[25.11.0, )"
+            },
             "Microsoft.AspNetCore.Authentication.JwtBearer": {
               "target": "Package",
               "version": "[8.0.10, )"
+            },
+            "Microsoft.AspNetCore.Diagnostics.HealthChecks": {
+              "target": "Package",
+              "version": "[2.2.0, )"
+            },
+            "Microsoft.Azure.DocumentDB.Core": {
+              "target": "Package",
+              "version": "[2.22.0, )"
+            },
+            "Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.10, )"
+            },
+            "Microsoft.Graph": {
+              "target": "Package",
+              "version": "[5.96.0, )"
+            },
+            "Serilog.AspNetCore": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Serilog.Settings.Configuration": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Serilog.Sinks.Console": {
+              "target": "Package",
+              "version": "[6.1.1, )"
+            },
+            "Serilog.Sinks.File": {
+              "target": "Package",
+              "version": "[7.0.0, )"
             },
             "Swashbuckle.AspNetCore": {
               "target": "Package",
@@ -86,24 +126,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.300/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.DATAS\\WebAPI.DATAS.csproj": {
+    "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.DATAS\\WebAPI.DATAS.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.DATAS\\WebAPI.DATAS.csproj",
+        "projectUniqueName": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.DATAS\\WebAPI.DATAS.csproj",
         "projectName": "WebAPI.DATAS",
-        "projectPath": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.DATAS\\WebAPI.DATAS.csproj",
-        "packagesPath": "C:\\Users\\Navi\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.DATAS\\obj\\",
+        "projectPath": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.DATAS\\WebAPI.DATAS.csproj",
+        "packagesPath": "C:\\Users\\Latitude\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.DATAS\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Navi\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Latitude\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -119,8 +159,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\WebAPI.MODEL.csproj": {
-                "projectPath": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\WebAPI.MODEL.csproj"
+              "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\WebAPI.MODEL.csproj": {
+                "projectPath": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\WebAPI.MODEL.csproj"
               }
             }
           }
@@ -186,24 +226,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.300/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\WebAPI.MODEL.csproj": {
+    "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\WebAPI.MODEL.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\WebAPI.MODEL.csproj",
+        "projectUniqueName": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\WebAPI.MODEL.csproj",
         "projectName": "WebAPI.MODEL",
-        "projectPath": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\WebAPI.MODEL.csproj",
-        "packagesPath": "C:\\Users\\Navi\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Navi\\OneDrive\\Escritorio\\PlasticHouseWebAPI Tarea\\WebAPI.MODEL\\obj\\",
+        "projectPath": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\WebAPI.MODEL.csproj",
+        "packagesPath": "C:\\Users\\Latitude\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Latitude\\Desktop\\ApiREST Repo\\OFFICIAL-API\\WebAPI.MODEL\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Navi\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Latitude\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -244,6 +284,10 @@
             "Microsoft.EntityFrameworkCore.SqlServer": {
               "target": "Package",
               "version": "[8.0.10, )"
+            },
+            "MongoDB.Driver": {
+              "target": "Package",
+              "version": "[3.5.0, )"
             }
           },
           "imports": [
@@ -262,7 +306,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.300/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

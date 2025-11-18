@@ -16,5 +16,6 @@ namespace WebAPI.MODEL
         public bool Estado { get; set; }
 
         public int Rol {  get; set; }
+        public string Secret { get; set; } = string.Empty;
     }
 }

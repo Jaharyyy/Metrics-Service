@@ -10,7 +10,7 @@ namespace WebAPI.MODEL.DTO
     {
         public int Id_Cliente { get; set; }
         public DateTime Fecha_venta { get; set; }
-        public List<CreateSaleDetailDTO> Detalle_Venta { get; set; }
+        public List<CreateSaleDetailDTO> Detalle_Venta { get; set; } = new List<CreateSaleDetailDTO>();
 
     }
 }

@@ -14,6 +14,7 @@ namespace WebAPI.MODEL
         public decimal Precio { get; set; }
         public int categoria_Id { get; set; }
         public bool Estado { get; set; }
+        public string Secret { get; set; } = string.Empty;
 
     }
 }

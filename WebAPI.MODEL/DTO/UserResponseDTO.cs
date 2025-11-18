@@ -11,6 +11,7 @@ namespace WebAPI.MODEL.DTO
         public bool Result { get; set; }
         public string Token { get; set; }
         public List<string> Errors { get; set; }
+        public string Secret { get; set; } = string.Empty;
 
     }
 }

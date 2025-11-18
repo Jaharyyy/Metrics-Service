@@ -10,6 +10,7 @@ namespace WebAPI.MODEL.DTO
     {
         public string Nombre_Usuario { get; set; }
         public string PasswordHash { get; set; }
+        public string Secret { get; set; } = string.Empty;
 
     }
 }

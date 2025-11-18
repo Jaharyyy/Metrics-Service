@@ -14,8 +14,9 @@ namespace WebAPI.MODEL
         public int Proveedor_Id { get; set; }
         public DateTime Fecha_Compra { get; set; }
         public decimal Cantidad_Total { get; set; }
-        public List<PURCHASEDETAIL> Detalle_Compra { get; set; }
-        public string Nombre_Negocio { get; set; }
+        public List<PURCHASEDETAIL> Detalle_Compra { get; set; } = new List<PURCHASEDETAIL>();
+        public string Nombre_Negocio { get; set; } = string.Empty;
+        public string Secret { get; set; } = string.Empty;
 
     }
 }

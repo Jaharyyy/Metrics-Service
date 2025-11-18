@@ -14,7 +14,8 @@ namespace WebAPI.MODEL
         public int Cantidad { get; set; }
         public decimal Precio_Unitario { get; set; }
         public decimal Linea_Total { get; set; }
-        public string Nombre_Producto { get; set; }
+        public string Nombre_Producto { get; set; } = string.Empty;
+        public string Secret { get; set; } = string.Empty;
 
     }
 }

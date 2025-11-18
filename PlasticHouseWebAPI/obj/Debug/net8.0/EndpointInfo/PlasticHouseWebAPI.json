@@ -176,33 +176,7 @@
         ],
         "responses": {
           "200": {
-            "description": "Success",
-            "content": {
-              "text/plain": {
-                "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/CUSTOMERS"
-                  }
-                }
-              },
-              "application/json": {
-                "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/CUSTOMERS"
-                  }
-                }
-              },
-              "text/json": {
-                "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/CUSTOMERS"
-                  }
-                }
-              }
-            }
+            "description": "Success"
           }
         }
       }
@@ -214,33 +188,7 @@
         ],
         "responses": {
           "200": {
-            "description": "Success",
-            "content": {
-              "text/plain": {
-                "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/CUSTOMERS"
-                  }
-                }
-              },
-              "application/json": {
-                "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/CUSTOMERS"
-                  }
-                }
-              },
-              "text/json": {
-                "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/CUSTOMERS"
-                  }
-                }
-              }
-            }
+            "description": "Success"
           }
         }
       }
@@ -254,41 +202,24 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/CUSTOMERS"
+                "$ref": "#/components/schemas/CustomerDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/CUSTOMERS"
+                "$ref": "#/components/schemas/CustomerDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/CUSTOMERS"
+                "$ref": "#/components/schemas/CustomerDTO"
               }
             }
           }
         },
         "responses": {
           "200": {
-            "description": "Success",
-            "content": {
-              "text/plain": {
-                "schema": {
-                  "type": "boolean"
-                }
-              },
-              "application/json": {
-                "schema": {
-                  "type": "boolean"
-                }
-              },
-              "text/json": {
-                "schema": {
-                  "type": "boolean"
-                }
-              }
-            }
+            "description": "Success"
           }
         }
       }
@@ -309,6 +240,25 @@
             }
           }
         ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CUSTOMERS"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CUSTOMERS"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CUSTOMERS"
+              }
+            }
+          }
+        },
         "responses": {
           "200": {
             "description": "Success",
@@ -369,6 +319,37 @@
                 }
               }
             }
+          }
+        }
+      }
+    },
+    "/api/Customers/actualizarCliente": {
+      "put": {
+        "tags": [
+          "Customers"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CUSTOMERS"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CUSTOMERS"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CUSTOMERS"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
           }
         }
       }
@@ -696,6 +677,167 @@
       "post": {
         "tags": [
           "Invoice"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/metricas/memoria/recientes": {
+      "get": {
+        "tags": [
+          "Metrics"
+        ],
+        "parameters": [
+          {
+            "name": "limite",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 100
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/metricas/memoria/resumen": {
+      "get": {
+        "tags": [
+          "Metrics"
+        ],
+        "parameters": [
+          {
+            "name": "limite",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 100
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/metricas/ping/recientes": {
+      "get": {
+        "tags": [
+          "Metrics"
+        ],
+        "parameters": [
+          {
+            "name": "limite",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 50
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/metricas/solicitudes/recientes": {
+      "get": {
+        "tags": [
+          "Metrics"
+        ],
+        "parameters": [
+          {
+            "name": "limite",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 50
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/metricas/tiempo/respuesta": {
+      "get": {
+        "tags": [
+          "Metrics"
+        ],
+        "parameters": [
+          {
+            "name": "limite",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 50
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/metricas/seguridad/intentros-fallidos/recientes": {
+      "get": {
+        "tags": [
+          "Metrics"
+        ],
+        "parameters": [
+          {
+            "name": "limite",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 50
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/metricas/tokens/uso/recientes": {
+      "get": {
+        "tags": [
+          "Metrics"
+        ],
+        "parameters": [
+          {
+            "name": "limite",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 100
+            }
+          }
         ],
         "responses": {
           "200": {
@@ -1182,6 +1324,55 @@
         }
       }
     },
+    "/api/Sales/cliente/{id}": {
+      "get": {
+        "tags": [
+          "Sales"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SALE"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SALE"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SALE"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/Sales/insertar_venta": {
       "post": {
         "tags": [
@@ -1226,6 +1417,37 @@
                 }
               }
             }
+          }
+        }
+      }
+    },
+    "/api/Sales/CreateSale": {
+      "post": {
+        "tags": [
+          "Sales"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateSaleDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateSaleDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateSaleDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
           }
         }
       }
@@ -1628,6 +1850,14 @@
           "productos_Id": {
             "type": "integer",
             "format": "int32"
+          },
+          "secret": {
+            "type": "string",
+            "nullable": true
+          },
+          "propertyName": {
+            "type": "string",
+            "nullable": true
           }
         },
         "additionalProperties": false
@@ -1661,6 +1891,10 @@
           },
           "estado": {
             "type": "boolean"
+          },
+          "secret": {
+            "type": "string",
+            "nullable": true
           }
         },
         "additionalProperties": false
@@ -1696,6 +1930,35 @@
           "cantidad": {
             "type": "integer",
             "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "CustomerDTO": {
+        "type": "object",
+        "properties": {
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "apellido": {
+            "type": "string",
+            "nullable": true
+          },
+          "telefono": {
+            "type": "string",
+            "nullable": true
+          },
+          "direccion": {
+            "type": "string",
+            "nullable": true
+          },
+          "estado": {
+            "type": "boolean"
+          },
+          "secret": {
+            "type": "string",
+            "nullable": true
           }
         },
         "additionalProperties": false
@@ -1773,6 +2036,10 @@
           "rol": {
             "type": "integer",
             "format": "int32"
+          },
+          "secret": {
+            "type": "string",
+            "nullable": true
           }
         },
         "additionalProperties": false
@@ -1862,6 +2129,10 @@
           "stock_Unitario": {
             "type": "integer",
             "format": "int32"
+          },
+          "secret": {
+            "type": "string",
+            "nullable": true
           }
         },
         "additionalProperties": false
@@ -1892,6 +2163,10 @@
           "fecha": {
             "type": "string",
             "format": "date-time"
+          },
+          "secret": {
+            "type": "string",
+            "nullable": true
           }
         },
         "additionalProperties": false
@@ -1921,6 +2196,10 @@
           },
           "estado": {
             "type": "boolean"
+          },
+          "secret": {
+            "type": "string",
+            "nullable": true
           }
         },
         "additionalProperties": false
@@ -1952,6 +2231,10 @@
             "nullable": true
           },
           "nombre_Negocio": {
+            "type": "string",
+            "nullable": true
+          },
+          "secret": {
             "type": "string",
             "nullable": true
           }
@@ -1986,6 +2269,10 @@
             "format": "double"
           },
           "nombre_Producto": {
+            "type": "string",
+            "nullable": true
+          },
+          "secret": {
             "type": "string",
             "nullable": true
           }
@@ -2071,6 +2358,10 @@
               "$ref": "#/components/schemas/USER_ROLE"
             },
             "nullable": true
+          },
+          "secret": {
+            "type": "string",
+            "nullable": true
           }
         },
         "additionalProperties": false
@@ -2122,6 +2413,14 @@
             "items": {
               "$ref": "#/components/schemas/SALEDETAIL"
             },
+            "nullable": true
+          },
+          "secret": {
+            "type": "string",
+            "nullable": true
+          },
+          "propertyName": {
+            "type": "string",
             "nullable": true
           }
         },
@@ -2182,6 +2481,10 @@
           },
           "estado": {
             "type": "boolean"
+          },
+          "secret": {
+            "type": "string",
+            "nullable": true
           }
         },
         "additionalProperties": false
@@ -2261,6 +2564,10 @@
           },
           "role": {
             "$ref": "#/components/schemas/ROLE"
+          },
+          "secret": {
+            "type": "string",
+            "nullable": true
           }
         },
         "additionalProperties": false
@@ -2289,6 +2596,10 @@
           "passwordHash": {
             "type": "string",
             "nullable": true
+          },
+          "secret": {
+            "type": "string",
+            "nullable": true
           }
         },
         "additionalProperties": false
@@ -2308,6 +2619,10 @@
             "items": {
               "type": "string"
             },
+            "nullable": true
+          },
+          "secret": {
+            "type": "string",
             "nullable": true
           }
         },
@@ -2353,7 +2668,7 @@
     "securitySchemes": {
       "Bearer": {
         "type": "apiKey",
-        "description": "JWT Authorization header using the Bearer scheme. +\r\n                       \\r\\n\\r\\n Enter prefix (Bearer), space, and then your token.\r\n                       Example: 'Bearer 1a234ert789fgcv%4578...'",
+        "description": "JWT Authorization header using the Bearer scheme. +\r\n                                \\r\\n\\r\\n Enter prefix (Bearer), space, and then your token.\r\n                                Example: 'Bearer 1a234ert789fgcv%4578...'",
         "name": "Authorization",
         "in": "header"
       }
